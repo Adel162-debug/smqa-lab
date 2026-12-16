@@ -5,8 +5,8 @@
     "name": "adgm8j4",
     "namespace": "default",
     "uid": "84937675-94af-4311-b89c-5ba9ef396a76",
-    "resourceVersion": "1796920884193995",
-    "generation": 3,
+    "resourceVersion": "1797414008000980",
+    "generation": 4,
     "creationTimestamp": "2026-12-10T16:37:17Z",
     "labels": {
       "grafana.app/deprecatedInternalID": "863105051865088"
@@ -15,7 +15,7 @@
       "grafana.app/createdBy": "user:cg6v9yjo2ic5cd",
       "grafana.app/saved-from-ui": "Grafana v13.4.0 (e360c799ed)",
       "grafana.app/updatedBy": "user:cg6v9yjo2ic5cd",
-      "grafana.app/updatedTimestamp": "2026-12-10T16:41:24Z"
+      "grafana.app/updatedTimestamp": "2026-12-16T09:40:07Z"
     }
   },
   "spec": {
@@ -201,7 +201,7 @@
               },
               "fieldConfig": {
                 "defaults": {
-                  "unit": "dtdurations",
+                  "unit": "dtdhms",
                   "thresholds": {
                     "mode": "absolute",
                     "steps": [
